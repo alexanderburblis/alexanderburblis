@@ -17,7 +17,7 @@ I build reporting that treasury and finance teams can use for decisions, based o
 A one-page Power BI treasury dashboard on a synthetic dataset, covering cash, bank limits and 13-week forecast quality.
 
 ### Tools
-Power BI, DAX, Power Query, SAP S/4HANA, 360T, Excel
+Power BI, DAX, Power Query, SAP S/4HANA, 360T, Excel, Python
 
 ### Languages
 English (C2), German (C1), Russian (native), French (A2)
