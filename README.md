@@ -1,8 +1,8 @@
 ## Alexander Burblis
 
-Treasury professional with ten years in corporate treasury and finance operations, now focused on finance BI and reporting.
+Treasury professional with ten years in corporate treasury: cash and liquidity, FX, credit facilities, banking and treasury controls.
 
-I build reporting that treasury and finance teams can use for decisions, based on first-hand experience of the processes behind the numbers.
+I combine that with finance BI: I build the reporting and checks that treasury and finance teams use for decisions, in Power BI, SQL and Python, based on first-hand experience of the processes behind the numbers.
 
 ### Background
 - Senior Treasury Analyst, Group Treasury, SWIFT (Brussels)
@@ -20,7 +20,7 @@ A treasury control tower on synthetic data: liquidity, bank limits, FX hedging, 
 Power BI, DAX, Power Query, SQL, BigQuery, Looker Studio, Python, SAP S/4HANA, 360T, Excel
 
 ### Languages
-English (C2), German (C1), Russian (native), French (A2)
+English (C2), German (C1), Russian (native)
 
 ### Contact
 alexander.burblis@gmail.com | [LinkedIn](https://www.linkedin.com/in/alexanderburblis)
