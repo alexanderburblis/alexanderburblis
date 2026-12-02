@@ -1,6 +1,6 @@
 ## Alexander Burblis
 
-Treasury professional with ten years in corporate treasury: cash and liquidity, FX, credit facilities, banking and treasury controls.
+Treasury professional: treasury roles at SWIFT and Delivery Hero, after six years in treasury accounting at Shutterstock. Cash and liquidity, FX, credit facilities, banking and treasury controls.
 
 I combine that with finance BI: I build the reporting and checks that treasury and finance teams use for decisions, in Power BI, SQL and Python, based on first-hand experience of the processes behind the numbers.
 
